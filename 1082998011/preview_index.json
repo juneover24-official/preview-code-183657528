@@ -1,7 +1,7 @@
 {
   "qq_number": "183657528",
   "group_number": "1082998011",
-  "updated_at": "2026-11-30T04:53:57+00:00",
+  "updated_at": "2026-12-12T17:32:57+00:00",
   "skins": [
     {
       "name": "「回忆录」Виктория-闷",
@@ -298,6 +298,13 @@
       "thumb": "审判の融闷.bdi_py_26_light_thumb.png",
       "full": "审判の融闷.bdi_py_26_light_thumb.png",
       "file_id": "3660811c02ea273aad4cd9023486886d"
+    },
+    {
+      "name": "「回忆录补偿」审判",
+      "file": "审判の彩闷.bds",
+      "thumb": "审判の彩闷.bds_py_26_light_thumb.png",
+      "full": "审判の彩闷.bds_py_26_light_thumb.png",
+      "file_id": "ab604f76b1ce5499e2328b43a6ac9cf9"
     }
   ]
 }
