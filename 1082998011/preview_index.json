@@ -1,7 +1,7 @@
 {
   "qq_number": "183657528",
   "group_number": "1082998011",
-  "updated_at": "2026-12-12T17:33:43+00:00",
+  "updated_at": "2026-12-12T17:35:39+00:00",
   "skins": [
     {
       "name": "「回忆录」Виктория-闷",
@@ -312,6 +312,13 @@
       "thumb": "审判の彩脆.bds_py_26_light_thumb.png",
       "full": "审判の彩脆.bds_py_26_light_thumb.png",
       "file_id": "b87ff7d2b7e17bd124bd57cb9be04dfa"
+    },
+    {
+      "name": "世纪骸骨序章「闷」",
+      "file": "世纪骸骨序章の彩闷.bds",
+      "thumb": "世纪骸骨序章の彩闷.bds_py_26_light_thumb.png",
+      "full": "世纪骸骨序章の彩闷.bds_py_26_light_thumb.png",
+      "file_id": "7386d210f1d1e473ec8f38159b48cea6"
     }
   ]
 }
