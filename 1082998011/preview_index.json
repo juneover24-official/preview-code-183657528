@@ -1,7 +1,7 @@
 {
   "qq_number": "183657528",
   "group_number": "1082998011",
-  "updated_at": "2026-12-17T05:02:21+00:00",
+  "updated_at": "2026-12-17T05:06:26+00:00",
   "skins": [
     {
       "name": "「回忆录」Виктория-闷",
@@ -333,6 +333,13 @@
       "thumb": "审判の融闷.bds_py_26_light_thumb.png",
       "full": "审判の融闷.bds_py_26_light_thumb.png",
       "file_id": "ac0b38806290e585a49b40e43f54c937"
+    },
+    {
+      "name": "焚旧烛「彩闷」",
+      "file": "焚旧烛の融闷.bds",
+      "thumb": "焚旧烛の融闷.bds_py_26_light_thumb.png",
+      "full": "焚旧烛の融闷.bds_py_26_light_thumb.png",
+      "file_id": "ca1ec79b6784556589e14c9bf68ca1d6"
     }
   ]
 }
