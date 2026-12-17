@@ -1,7 +1,7 @@
 {
   "qq_number": "183657528",
   "group_number": "1121339381",
-  "updated_at": "2026-12-17T05:23:07+00:00",
+  "updated_at": "2026-12-17T05:23:52+00:00",
   "skins": [
     {
       "name": "»苦百合",
@@ -385,6 +385,13 @@
       "thumb": "淡雪色脆_融合.bds_py_26_light_thumb.png",
       "full": "淡雪色脆_融合.bds_py_26_light_thumb.png",
       "file_id": "8139dcf25e4821dcfef7172cf0dcc92a"
+    },
+    {
+      "name": "淡雪色",
+      "file": "淡雪色闷_融合.bds",
+      "thumb": "淡雪色闷_融合.bds_py_26_light_thumb.png",
+      "full": "淡雪色闷_融合.bds_py_26_light_thumb.png",
+      "file_id": "e0326094b6548265ce795eaeb67dbb07"
     }
   ]
 }
