@@ -1,7 +1,7 @@
 {
   "qq_number": "183657528",
   "group_number": "1095591823",
-  "updated_at": "2026-12-23T12:14:48+00:00",
+  "updated_at": "2026-12-23T12:16:14+00:00",
   "skins": [
     {
       "name": "回忆录-罪1",
@@ -105,6 +105,13 @@
       "thumb": "白昼圣咏-水滴.bdi_py_26_light_thumb.png",
       "full": "白昼圣咏-水滴.bdi_py_26_light_thumb.png",
       "file_id": "8c4ef81523e6738445e6e424ffc2f2f8"
+    },
+    {
+      "name": "白昼圣咏.闷闷",
+      "file": "白昼圣咏-单闷.bdi",
+      "thumb": "白昼圣咏-单闷.bdi_py_26_light_thumb.png",
+      "full": "白昼圣咏-单闷.bdi_py_26_light_thumb.png",
+      "file_id": "abce1f442c7dc6219c2c9be9e5fa9ac7"
     }
   ]
 }
