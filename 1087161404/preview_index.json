@@ -1,7 +1,7 @@
 {
   "qq_number": "183657528",
   "group_number": "1087161404",
-  "updated_at": "2026-12-26T14:11:17+00:00",
+  "updated_at": "2026-12-26T14:12:16+00:00",
   "skins": [
     {
       "name": "乐妍贴纸底包1",
@@ -362,6 +362,13 @@
       "thumb": "莓莓春日序の闷.bds_py_26_light_thumb.png",
       "full": "莓莓春日序の闷.bds_py_26_light_thumb.png",
       "file_id": "72e4bc7338e8631d884720225d20fba4"
+    },
+    {
+      "name": "莓莓春日序",
+      "file": "莓莓春日序の脆.bds",
+      "thumb": "莓莓春日序の脆.bds_py_26_light_thumb.png",
+      "full": "莓莓春日序の脆.bds_py_26_light_thumb.png",
+      "file_id": "cf56d8613ba7bfecb0aff5f49259d4e5"
     }
   ]
 }
