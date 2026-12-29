@@ -1,7 +1,7 @@
 {
   "qq_number": "183657528",
   "group_number": "1121339381",
-  "updated_at": "2026-12-17T05:23:52+00:00",
+  "updated_at": "2026-12-29T02:11:58+00:00",
   "skins": [
     {
       "name": "»苦百合",
@@ -392,6 +392,13 @@
       "thumb": "淡雪色闷_融合.bds_py_26_light_thumb.png",
       "full": "淡雪色闷_融合.bds_py_26_light_thumb.png",
       "file_id": "e0326094b6548265ce795eaeb67dbb07"
+    },
+    {
+      "name": "沉花信-绿",
+      "file": "沉花信绿-脆闷.bdi",
+      "thumb": "沉花信绿-脆闷.bdi_py_26_light_thumb.png",
+      "full": "沉花信绿-脆闷.bdi_py_26_light_thumb.png",
+      "file_id": "6fe7b1881bdf49d0177f3ab0ee61d1da"
     }
   ]
 }
